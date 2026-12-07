@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#081626"/><stop offset="0.6" stop-color="#0F2A44"/><stop offset="1" stop-color="#14395C"/></linearGradient>
+<linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0.35"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+<g opacity="0.07" stroke="#fff"><path d="M0 64H1200M0 128H1200M0 192H1200M0 256H1200"/><path d="M150 0V320M300 0V320M450 0V320M600 0V320M750 0V320M900 0V320M1050 0V320"/></g>
+<path d="M820 270 L826 261 L832 265 L838 265 L844 263 L850 273 L856 281 L862 275 L868 273 L874 274 L880 264 L886 259 L892 266 L898 269 L904 269 L910 278 L916 281 L922 272 L928 268 L934 269 L940 261 L946 260 L952 271 L958 274 L964 273 L970 279 L976 278 L982 266 L988 264 L994 266 L1000 262 L1006 265 L1012 277 L1018 278 L1024 125 L1030 114 L1036 121 L1042 124 L1048 114 L1054 121 L1060 124 L1066 114 L1072 121 L1078 124 L1084 114 L1090 272 L1096 266 L1102 258 L1108 264 L1114 272 L1120 271 L1126 275 L1132 282 L1138 274 L1144 266 L1150 267 L1156 264 L1162 260 L1168 269 L1174 277 L1180 274 L1180 300 L820 300 Z" fill="url(#a)"/>
+<path d="M820 270 L826 261 L832 265 L838 265 L844 263 L850 273 L856 281 L862 275 L868 273 L874 274 L880 264 L886 259 L892 266 L898 269 L904 269 L910 278 L916 281 L922 272 L928 268 L934 269 L940 261 L946 260 L952 271 L958 274 L964 273 L970 279 L976 278 L982 266 L988 264 L994 266 L1000 262 L1006 265 L1012 277 L1018 278 L1024 125 L1030 114 L1036 121 L1042 124 L1048 114 L1054 121 L1060 124 L1066 114 L1072 121 L1078 124 L1084 114 L1090 272 L1096 266 L1102 258 L1108 264 L1114 272 L1120 271 L1126 275 L1132 282 L1138 274 L1144 266 L1150 267 L1156 264 L1162 260 L1168 269 L1174 277 L1180 274" fill="none" stroke="#2DD4BF" stroke-width="3" stroke-linejoin="round"/>
+<line x1="820" y1="150" x2="1180" y2="150" stroke="#38BDF8" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.7"/>
+<rect x="64" y="58" width="72" height="6" rx="3" fill="#2DD4BF"/>
+<text x="64" y="112" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">Monitoring &amp; Visualization</text>
+<text x="64" y="162" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="44" font-weight="800" fill="#FFFFFF">of System Performance</text>
+<text x="64" y="206" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#CBD5E1">Python (psutil)  ·  Netdata  ·  Grafana  ·  Looker Studio</text>
+<text x="64" y="250" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#2DD4BF" letter-spacing="2.5">DIGITAL FORENSICS &amp; CYBERSECURITY  ·  TEAM PROJECT</text>
+</svg>
