@@ -141,13 +141,6 @@ monitored machine. Alert thresholds are set at the top of `collect_metrics.py` (
 📅 Project timeline and member contributions:
 [`documentation/Enas Alnaseri Timeline and Member Contribution.pdf`](documentation/Enas%20Alnaseri%20Timeline%20and%20Member%20Contribution.pdf)
 
-## Data and privacy
-
-> [!IMPORTANT]
-> Only safe, sanitized sample data is stored here. No real forensic data, sensitive data or personal data
-> is uploaded, and screenshots are checked so that IP addresses, usernames and passwords are removed or
-> blurred before upload.
-
 ---
 
 <p align="center">
